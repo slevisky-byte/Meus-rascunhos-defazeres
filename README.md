@@ -1,4 +1,4 @@
-# Meus-rascunhos-defazeres
+# Meus-rascunhos
 Repositório para organizar meus estudos de inglês e programação
 # Meu Primeiro Projeto no GitHub
 
